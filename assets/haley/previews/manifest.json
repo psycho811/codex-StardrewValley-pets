@@ -1,0 +1,125 @@
+{
+  "source": "/Users/orange/software/pets/assets/haley/haley-original-sheet.png",
+  "source_sha256": "4385468a80c0a1b9b76a860fab1afbd2a0f7a6300ff9101d66c435a846cb258d",
+  "source_url": "https://github.com/Huu-Yuu/StardewValley-Assets",
+  "frame_size": [
+    16,
+    32
+  ],
+  "scale": 8,
+  "notes": "Only original frames are cropped and enlarged with nearest-neighbor. Sequencing and timing are arranged for these previews, not a claim of exact in-game playback.",
+  "previews": [
+    {
+      "name": "正面拍照",
+      "file": "/Users/orange/software/pets/assets/haley/previews/haley-photo-front.gif",
+      "original_frame_indices": [
+        30,
+        31,
+        30,
+        0
+      ],
+      "duration_ms": [
+        800,
+        450,
+        500,
+        700
+      ],
+      "pixel_preservation_verified": true,
+      "play_once": false
+    },
+    {
+      "name": "笑脸变化",
+      "file": "/Users/orange/software/pets/assets/haley/previews/haley-smile.gif",
+      "original_frame_indices": [
+        16,
+        17,
+        18,
+        19,
+        18,
+        17
+      ],
+      "duration_ms": [
+        450,
+        250,
+        350,
+        250,
+        350,
+        450
+      ],
+      "pixel_preservation_verified": true,
+      "play_once": false
+    },
+    {
+      "name": "花舞节跳舞",
+      "file": "/Users/orange/software/pets/assets/haley/previews/haley-flower-dance.gif",
+      "original_frame_indices": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "duration_ms": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "pixel_preservation_verified": true,
+      "play_once": false
+    },
+    {
+      "name": "朝右站姿→亲吻",
+      "file": "/Users/orange/software/pets/assets/haley/previews/haley-kiss-right-v2.gif",
+      "original_frame_indices": [
+        4,
+        28
+      ],
+      "duration_ms": [
+        300,
+        700
+      ],
+      "pixel_preservation_verified": true,
+      "play_once": false
+    },
+    {
+      "name": "低头表情",
+      "file": "/Users/orange/software/pets/assets/haley/previews/haley-head-down.gif",
+      "original_frame_indices": [
+        0,
+        22,
+        0
+      ],
+      "duration_ms": [
+        900,
+        1100,
+        700
+      ],
+      "pixel_preservation_verified": true,
+      "play_once": false
+    },
+    {
+      "name": "婚纱：正面→转身→亲吻",
+      "file": "/Users/orange/software/pets/assets/haley/previews/haley-white-dress.gif",
+      "original_frame_indices": [
+        36,
+        37,
+        38
+      ],
+      "duration_ms": [
+        700,
+        300,
+        1000
+      ],
+      "pixel_preservation_verified": true,
+      "play_once": false
+    }
+  ]
+}

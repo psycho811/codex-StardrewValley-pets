@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/Huu-Yuu/StardewValley-Assets",
+  "source_commit": "59d08a87cf3cc2930b4bc4b7d93cbe60696c5437",
+  "source_member": "星露谷物语素材/Stardew valley/Characters/Leah..png",
+  "sheet_sha256": "470e3497ace33695da419f55507bf06df10b9931cce25e35b1096c98af115e97",
+  "archive_sha256": "45ab2a796878fe9407223d98444cc2b631bf91213d705091059e67a53b040b09",
+  "archive_git_blob_sha1": "9c25b7587f061e18afc772ce439f732cb25cc1da",
+  "archive_git_blob_sha1_verified": true,
+  "portraits": {
+    "source_member": "星露谷物语素材/Stardew valley/Portraits/Leah..png",
+    "sha256": "780987c07f9d4a34cb2f0f438059719ec9175820d25a355882b1f2a3f3ec21d9"
+  },
+  "frame_size": [16, 32],
+  "processing": "Direct crop and integer nearest-neighbor enlargement; no redrawing, recoloring, mirroring, or smoothing. Preview groups, sequences, and timings are arranged for inspection."
+}

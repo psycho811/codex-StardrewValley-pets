@@ -1,0 +1,12 @@
+{
+  "source": "https://github.com/Huu-Yuu/StardewValley-Assets",
+  "source_member": "星露谷物语素材/Stardew valley/Characters/Haley..png",
+  "user_reference": "https://zh.stardewvalleywiki.com/海莉",
+  "sheet_sha256": "4385468a80c0a1b9b76a860fab1afbd2a0f7a6300ff9101d66c435a846cb258d",
+  "frame_size": [
+    16,
+    32
+  ],
+  "processing": "Direct crop and integer nearest-neighbor enlargement; no redrawing, recoloring, or smoothing.",
+  "preview_gif_frame_duration_ms": 180
+}

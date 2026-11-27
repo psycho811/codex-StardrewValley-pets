@@ -1,0 +1,7 @@
+{
+  "id": "robin",
+  "displayName": "罗宾",
+  "description": "原版像素罗宾：站立、左右行走、抬手、抱臂、叉腿站姿、挥动工具和喝饮料。",
+  "spriteVersionNumber": 1,
+  "spritesheetPath": "spritesheet.webp"
+}

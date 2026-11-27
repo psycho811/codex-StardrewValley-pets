@@ -1,0 +1,28 @@
+{
+  "source": "https://github.com/Huu-Yuu/StardewValley-Assets",
+  "source_commit": "59d08a87cf3cc2930b4bc4b7d93cbe60696c5437",
+  "archive_git_blob_sha1": "9c25b7587f061e18afc772ce439f732cb25cc1da",
+  "archive_git_blob_sha1_verified": true,
+  "archive_sha256": "45ab2a796878fe9407223d98444cc2b631bf91213d705091059e67a53b040b09",
+  "frame_size": [
+    16,
+    32
+  ],
+  "processing": "Direct crop and integer nearest-neighbor enlargement; no redrawing, recoloring, mirroring, or smoothing. Preview sequences and timings are arranged for inspection.",
+  "sheet": {
+    "source_member": "星露谷物语素材/Stardew valley/Characters/Abigail..png",
+    "sha256": "c1b3aed5e96cae8beba3bd9817106fece4cbeabdef36e35c9810e5c33b5e92c6",
+    "size": [
+      64,
+      416
+    ]
+  },
+  "portraits": {
+    "source_member": "星露谷物语素材/Stardew valley/Portraits/Abigail..png",
+    "sha256": "9bc581c437414d9e67c1f8f24b974acba66ccda2362c659f0f9639494feadba8",
+    "size": [
+      128,
+      320
+    ]
+  }
+}

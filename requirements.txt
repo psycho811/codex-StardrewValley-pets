@@ -1,0 +1,4 @@
+# Reproducible build dependency; verified with Python 3.12.14 on macOS.
+# Python 3.10+ is required. Pillow must have WebP support.
+# Image.get_flattened_data() is used by the pixel and GIF timeline checks.
+Pillow==12.3.0

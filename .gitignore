@@ -1,0 +1,27 @@
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Reproducible build intermediates, old versions, and local installation logs
+/build/
+
+# Release archives are uploaded as GitHub Release attachments
+/dist/*.zip
+/scripts/package_release.py
+
+# Do not ignore LICENSE files or source attribution records.
+# Game images/previews in assets/ and dist/ are NOT automatically excluded.
+# Review THIRD_PARTY_NOTICES.md before making a public commit or release.

@@ -1,0 +1,36 @@
+{
+  "source": "https://github.com/Huu-Yuu/StardewValley-Assets",
+  "source_commit": "59d08a87cf3cc2930b4bc4b7d93cbe60696c5437",
+  "archive_sha256": "45ab2a796878fe9407223d98444cc2b631bf91213d705091059e67a53b040b09",
+  "archive_git_blob_sha1": "9c25b7587f061e18afc772ce439f732cb25cc1da",
+  "archive_git_blob_sha1_verified_on_extraction": true,
+  "files": [
+    {
+      "file": "robin-original-sheet.png",
+      "sha256": "387c8226c35bbd018ce4e4e5d4e54db862fa9b0e4f157c1621a968ac133943f7",
+      "source_member": "星露谷物语素材/Stardew valley/Characters/Robin..png",
+      "size": [
+        64,
+        288
+      ]
+    },
+    {
+      "file": "robin-original-portraits.png",
+      "sha256": "f2a7645f515a39df7752cbed9dcac2bc92226f2081e63c32fd55f228d40c8be3",
+      "source_member": "星露谷物语素材/Stardew valley/Portraits/Robin..png",
+      "size": [
+        128,
+        192
+      ]
+    },
+    {
+      "file": "robin-work-original-sheet.png",
+      "sha256": "098f0d2c15c0fbd876eec5bdf17e1a75cc0480825b4a43ba444e5c585cd23c83",
+      "source_member": "星露谷物语素材/Stardew valley/LooseSprites/robinAtWork..png",
+      "size": [
+        320,
+        96
+      ]
+    }
+  ]
+}

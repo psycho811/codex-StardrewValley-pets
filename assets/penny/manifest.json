@@ -1,0 +1,207 @@
+{
+  "source": "penny-original-sheet.png",
+  "source_sha256": "46a5f405316721a3cb10a000b74684095c6c400034030399c5c988d453fea6a2",
+  "frame_size": [
+    16,
+    32
+  ],
+  "used_frame_indices": [
+    0,
+    4,
+    5,
+    6,
+    7,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "box": [
+        0,
+        0,
+        16,
+        32
+      ],
+      "file": "frames/00.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 4,
+      "box": [
+        0,
+        32,
+        16,
+        64
+      ],
+      "file": "frames/04.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 5,
+      "box": [
+        16,
+        32,
+        32,
+        64
+      ],
+      "file": "frames/05.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 6,
+      "box": [
+        32,
+        32,
+        48,
+        64
+      ],
+      "file": "frames/06.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 7,
+      "box": [
+        48,
+        32,
+        64,
+        64
+      ],
+      "file": "frames/07.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 12,
+      "box": [
+        0,
+        96,
+        16,
+        128
+      ],
+      "file": "frames/12.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 13,
+      "box": [
+        16,
+        96,
+        32,
+        128
+      ],
+      "file": "frames/13.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 14,
+      "box": [
+        32,
+        96,
+        48,
+        128
+      ],
+      "file": "frames/14.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 15,
+      "box": [
+        48,
+        96,
+        64,
+        128
+      ],
+      "file": "frames/15.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 18,
+      "box": [
+        32,
+        128,
+        48,
+        160
+      ],
+      "file": "frames/18.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 19,
+      "box": [
+        48,
+        128,
+        64,
+        160
+      ],
+      "file": "frames/19.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 23,
+      "box": [
+        48,
+        160,
+        64,
+        192
+      ],
+      "file": "frames/23.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 24,
+      "box": [
+        0,
+        192,
+        16,
+        224
+      ],
+      "file": "frames/24.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 25,
+      "box": [
+        16,
+        192,
+        32,
+        224
+      ],
+      "file": "frames/25.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 26,
+      "box": [
+        32,
+        192,
+        48,
+        224
+      ],
+      "file": "frames/26.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 27,
+      "box": [
+        48,
+        192,
+        64,
+        224
+      ],
+      "file": "frames/27.png",
+      "rgba_pixels_verified": true
+    }
+  ],
+  "previews_directory": "../../dist/penny-previews",
+  "mapping_file": "../../build/penny/mapping.json",
+  "notes": "Only source frames used by the current pet are exported. The complete original sheet is retained unchanged for reproducible builds."
+}

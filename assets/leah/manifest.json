@@ -1,0 +1,905 @@
+{
+  "source": "leah-original-sheet.png",
+  "source_sha256": "470e3497ace33695da419f55507bf06df10b9931cce25e35b1096c98af115e97",
+  "frame_size": [
+    16,
+    32
+  ],
+  "empty_frame_indices": [
+    39
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "box": [
+        0,
+        0,
+        16,
+        32
+      ],
+      "file": "frames/00.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 1,
+      "box": [
+        16,
+        0,
+        32,
+        32
+      ],
+      "file": "frames/01.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 2,
+      "box": [
+        32,
+        0,
+        48,
+        32
+      ],
+      "file": "frames/02.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 3,
+      "box": [
+        48,
+        0,
+        64,
+        32
+      ],
+      "file": "frames/03.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 4,
+      "box": [
+        0,
+        32,
+        16,
+        64
+      ],
+      "file": "frames/04.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 5,
+      "box": [
+        16,
+        32,
+        32,
+        64
+      ],
+      "file": "frames/05.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 6,
+      "box": [
+        32,
+        32,
+        48,
+        64
+      ],
+      "file": "frames/06.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 7,
+      "box": [
+        48,
+        32,
+        64,
+        64
+      ],
+      "file": "frames/07.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 8,
+      "box": [
+        0,
+        64,
+        16,
+        96
+      ],
+      "file": "frames/08.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 9,
+      "box": [
+        16,
+        64,
+        32,
+        96
+      ],
+      "file": "frames/09.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 10,
+      "box": [
+        32,
+        64,
+        48,
+        96
+      ],
+      "file": "frames/10.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 11,
+      "box": [
+        48,
+        64,
+        64,
+        96
+      ],
+      "file": "frames/11.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 12,
+      "box": [
+        0,
+        96,
+        16,
+        128
+      ],
+      "file": "frames/12.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 13,
+      "box": [
+        16,
+        96,
+        32,
+        128
+      ],
+      "file": "frames/13.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 14,
+      "box": [
+        32,
+        96,
+        48,
+        128
+      ],
+      "file": "frames/14.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 15,
+      "box": [
+        48,
+        96,
+        64,
+        128
+      ],
+      "file": "frames/15.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 16,
+      "box": [
+        0,
+        128,
+        16,
+        160
+      ],
+      "file": "frames/16.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 17,
+      "box": [
+        16,
+        128,
+        32,
+        160
+      ],
+      "file": "frames/17.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 18,
+      "box": [
+        32,
+        128,
+        48,
+        160
+      ],
+      "file": "frames/18.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 19,
+      "box": [
+        48,
+        128,
+        64,
+        160
+      ],
+      "file": "frames/19.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 20,
+      "box": [
+        0,
+        160,
+        16,
+        192
+      ],
+      "file": "frames/20.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 21,
+      "box": [
+        16,
+        160,
+        32,
+        192
+      ],
+      "file": "frames/21.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 22,
+      "box": [
+        32,
+        160,
+        48,
+        192
+      ],
+      "file": "frames/22.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 23,
+      "box": [
+        48,
+        160,
+        64,
+        192
+      ],
+      "file": "frames/23.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 24,
+      "box": [
+        0,
+        192,
+        16,
+        224
+      ],
+      "file": "frames/24.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 25,
+      "box": [
+        16,
+        192,
+        32,
+        224
+      ],
+      "file": "frames/25.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 26,
+      "box": [
+        32,
+        192,
+        48,
+        224
+      ],
+      "file": "frames/26.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 27,
+      "box": [
+        48,
+        192,
+        64,
+        224
+      ],
+      "file": "frames/27.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 28,
+      "box": [
+        0,
+        224,
+        16,
+        256
+      ],
+      "file": "frames/28.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 29,
+      "box": [
+        16,
+        224,
+        32,
+        256
+      ],
+      "file": "frames/29.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 30,
+      "box": [
+        32,
+        224,
+        48,
+        256
+      ],
+      "file": "frames/30.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 31,
+      "box": [
+        48,
+        224,
+        64,
+        256
+      ],
+      "file": "frames/31.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 32,
+      "box": [
+        0,
+        256,
+        16,
+        288
+      ],
+      "file": "frames/32.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 33,
+      "box": [
+        16,
+        256,
+        32,
+        288
+      ],
+      "file": "frames/33.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 34,
+      "box": [
+        32,
+        256,
+        48,
+        288
+      ],
+      "file": "frames/34.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 35,
+      "box": [
+        48,
+        256,
+        64,
+        288
+      ],
+      "file": "frames/35.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 36,
+      "box": [
+        0,
+        288,
+        16,
+        320
+      ],
+      "file": "frames/36.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 37,
+      "box": [
+        16,
+        288,
+        32,
+        320
+      ],
+      "file": "frames/37.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 38,
+      "box": [
+        32,
+        288,
+        48,
+        320
+      ],
+      "file": "frames/38.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 40,
+      "box": [
+        0,
+        320,
+        16,
+        352
+      ],
+      "file": "frames/40.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 41,
+      "box": [
+        16,
+        320,
+        32,
+        352
+      ],
+      "file": "frames/41.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 42,
+      "box": [
+        32,
+        320,
+        48,
+        352
+      ],
+      "file": "frames/42.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 43,
+      "box": [
+        48,
+        320,
+        64,
+        352
+      ],
+      "file": "frames/43.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 44,
+      "box": [
+        0,
+        352,
+        16,
+        384
+      ],
+      "file": "frames/44.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 45,
+      "box": [
+        16,
+        352,
+        32,
+        384
+      ],
+      "file": "frames/45.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 46,
+      "box": [
+        32,
+        352,
+        48,
+        384
+      ],
+      "file": "frames/46.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 47,
+      "box": [
+        48,
+        352,
+        64,
+        384
+      ],
+      "file": "frames/47.png",
+      "rgba_pixels_verified": true
+    }
+  ],
+  "portraits": [
+    {
+      "index": 0,
+      "box": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "file": "portraits/00.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 1,
+      "box": [
+        64,
+        0,
+        128,
+        64
+      ],
+      "file": "portraits/01.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 2,
+      "box": [
+        0,
+        64,
+        64,
+        128
+      ],
+      "file": "portraits/02.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 3,
+      "box": [
+        64,
+        64,
+        128,
+        128
+      ],
+      "file": "portraits/03.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 4,
+      "box": [
+        0,
+        128,
+        64,
+        192
+      ],
+      "file": "portraits/04.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 5,
+      "box": [
+        64,
+        128,
+        128,
+        192
+      ],
+      "file": "portraits/05.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 6,
+      "box": [
+        0,
+        192,
+        64,
+        256
+      ],
+      "file": "portraits/06.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 7,
+      "box": [
+        64,
+        192,
+        128,
+        256
+      ],
+      "file": "portraits/07.png",
+      "rgba_pixels_verified": true
+    },
+    {
+      "index": 8,
+      "box": [
+        0,
+        256,
+        64,
+        320
+      ],
+      "file": "portraits/08.png",
+      "rgba_pixels_verified": true
+    }
+  ],
+  "previews_directory": "../../dist/leah-previews",
+  "previews": [
+    {
+      "name": "正面行走",
+      "file": "walking-front.gif",
+      "strip": "walking-front-frames.png",
+      "original_frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "duration_ms": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    },
+    {
+      "name": "向右行走",
+      "file": "walking-right.gif",
+      "strip": "walking-right-frames.png",
+      "original_frame_indices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "duration_ms": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    },
+    {
+      "name": "背面行走",
+      "file": "walking-back.gif",
+      "strip": "walking-back-frames.png",
+      "original_frame_indices": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "duration_ms": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    },
+    {
+      "name": "向左行走",
+      "file": "walking-left.gif",
+      "strip": "walking-left-frames.png",
+      "original_frame_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "duration_ms": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    },
+    {
+      "name": "挥动工具",
+      "file": "tool.gif",
+      "strip": "tool-frames.png",
+      "original_frame_indices": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "duration_ms": [
+        250,
+        250,
+        250,
+        250
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    },
+    {
+      "name": "侧身抬手",
+      "file": "side-hand.gif",
+      "strip": "side-hand-frames.png",
+      "original_frame_indices": [
+        20
+      ],
+      "duration_ms": [
+        1000
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": true
+    },
+    {
+      "name": "低头闭眼",
+      "file": "head-down.gif",
+      "strip": "head-down-frames.png",
+      "original_frame_indices": [
+        21
+      ],
+      "duration_ms": [
+        1000
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": true
+    },
+    {
+      "name": "抬手姿势",
+      "file": "raised-hand.gif",
+      "strip": "raised-hand-frames.png",
+      "original_frame_indices": [
+        22,
+        23
+      ],
+      "duration_ms": [
+        450,
+        450
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    },
+    {
+      "name": "倾斜坐姿",
+      "file": "leaning.gif",
+      "strip": "leaning-frames.png",
+      "original_frame_indices": [
+        24
+      ],
+      "duration_ms": [
+        1000
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": true
+    },
+    {
+      "name": "侧身亲吻姿势",
+      "file": "kiss.gif",
+      "strip": "kiss-frames.png",
+      "original_frame_indices": [
+        25
+      ],
+      "duration_ms": [
+        1000
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": true
+    },
+    {
+      "name": "站立姿势备选",
+      "file": "standing-variants.gif",
+      "strip": "standing-variants-frames.png",
+      "original_frame_indices": [
+        26,
+        27
+      ],
+      "duration_ms": [
+        700,
+        700
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    },
+    {
+      "name": "半透明姿势",
+      "file": "partial-alpha-poses.gif",
+      "strip": "partial-alpha-poses-frames.png",
+      "original_frame_indices": [
+        28,
+        29
+      ],
+      "duration_ms": [
+        500,
+        500
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    },
+    {
+      "name": "侧身抱臂",
+      "file": "folded-arms.gif",
+      "strip": "folded-arms-frames.png",
+      "original_frame_indices": [
+        30,
+        31
+      ],
+      "duration_ms": [
+        500,
+        500
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    },
+    {
+      "name": "手持浅色板状物",
+      "file": "held-board.gif",
+      "strip": "held-board-frames.png",
+      "original_frame_indices": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "duration_ms": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    },
+    {
+      "name": "婚纱姿势",
+      "file": "wedding.gif",
+      "strip": "wedding-frames.png",
+      "original_frame_indices": [
+        36,
+        37,
+        38
+      ],
+      "duration_ms": [
+        700,
+        700,
+        700
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    },
+    {
+      "name": "花舞裙舞蹈",
+      "file": "flower-dance.gif",
+      "strip": "flower-dance-frames.png",
+      "original_frame_indices": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "duration_ms": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ],
+      "composited_pixels_and_timing_verified": true,
+      "static": false
+    }
+  ],
+  "notes": "Preview groups describe visible poses. Order and timings are for inspection, not verified in-game animation timing. PNG extracts preserve source RGBA; GIFs composite against a light background to show partial alpha accurately."
+}

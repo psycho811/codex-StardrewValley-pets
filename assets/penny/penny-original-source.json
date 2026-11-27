@@ -1,0 +1,17 @@
+{
+  "source": "https://github.com/Huu-Yuu/StardewValley-Assets",
+  "source_commit": "59d08a87cf3cc2930b4bc4b7d93cbe60696c5437",
+  "source_member": "星露谷物语素材/Stardew valley/Characters/Penny..png",
+  "sheet_sha256": "46a5f405316721a3cb10a000b74684095c6c400034030399c5c988d453fea6a2",
+  "archive_sha256": "45ab2a796878fe9407223d98444cc2b631bf91213d705091059e67a53b040b09",
+  "archive_git_blob_sha1_verified": true,
+  "portraits": {
+    "source_member": "星露谷物语素材/Stardew valley/Portraits/Penny..png",
+    "sha256": "0ac89b097cdb9cdf0c3c78ecc93d410ae684de634a1e11b205282c447fe23b5f"
+  },
+  "frame_size": [
+    16,
+    32
+  ],
+  "processing": "Direct crop and integer nearest-neighbor enlargement; no redrawing, recoloring, mirroring, or smoothing. Preview sequences and timings are arranged for inspection."
+}
