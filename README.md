@@ -10,7 +10,9 @@ A collection of Stardew Valley pets for the Codex desktop app, featuring Haley, 
 
 I sincerely hope these little companions give you a boost while you work. After all, there’s always another spring in Stardew Valley!
 
-## Animation previews
+<a name="animation-previews"></a>
+
+## 🎞️ Animation previews
 
 ### Haley
 
@@ -42,13 +44,13 @@ I sincerely hope these little companions give you a boost while you work. After 
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | <img src="dist/robin-previews/idle.gif" alt="Robin standing" width="72"> | <img src="dist/robin-previews/running.gif" alt="Robin swinging a tool while facing sideways" width="72"> | <img src="dist/robin-previews/waiting.gif" alt="Robin standing" width="72"> | <img src="dist/robin-previews/running-left.gif" alt="Robin walking left" width="72"> | <img src="dist/robin-previews/running-right.gif" alt="Robin walking right" width="72"> | <img src="dist/robin-previews/waving.gif" alt="Robin raising a hand" width="72"> | <img src="dist/robin-previews/jumping.gif" alt="Robin folding her arms while facing forward" width="72"> | <img src="dist/robin-previews/failed.gif" alt="Robin standing with her legs apart" width="72"> | <img src="dist/robin-previews/review.gif" alt="Robin having a drink" width="72"> |
 
-## Installation
+## 📦 Installation
 
 1. Download `stardew-codex-pets.zip` from **Releases → Assets** on GitHub and extract it. You can also use the pet folders you built locally in `dist/`.
 2. Copy the pet folders you want into `~/.codex/pets/`, or into the `pets/` folder under `CODEX_HOME` if set. Each pet folder should contain `pet.json` and `spritesheet.webp`.
 3. In Codex, open **Settings → Pets**, refresh the list, and select your pet.
 
-## Build
+## 🛠️ Build
 
 Place the source images under `assets/<pet-id>/`. Each character’s `*-original-source.json` lists the source paths and checksums. Run these commands from the project root with Python 3.12. Install dependencies once, then run the build to generate all pets.
 
@@ -63,7 +65,7 @@ To build one or more pets, pass their IDs, for example `python scripts/build_pet
 
 This project’s code and docs are licensed under [MIT](LICENSE). The bundled tools and original game art are subject to their respective rights holders’ terms. Check the artwork’s redistribution rights before publishing sprite sheets, previews, or install packages. See [third-party notices](THIRD_PARTY_NOTICES.md).
 
-## Thanks
+## 🌷 Thanks
 
 Thanks to ConcernedApe (Eric Barone) for creating [Stardew Valley](https://www.stardewvalley.net) and its memorable characters.
 

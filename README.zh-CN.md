@@ -10,7 +10,9 @@
 
 希望这些可爱的小角色能在工作时给予你力量，毕竟星露谷永远有下一个春天！
 
-## 动画预览
+<a name="动画预览"></a>
+
+## 🎞️ 动画预览
 
 ### 海莉 Haley
 
@@ -42,13 +44,13 @@
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | <img src="dist/robin-previews/idle.gif" alt="罗宾正面站立" width="72"> | <img src="dist/robin-previews/running.gif" alt="罗宾侧身挥动工具" width="72"> | <img src="dist/robin-previews/waiting.gif" alt="罗宾正面站立" width="72"> | <img src="dist/robin-previews/running-left.gif" alt="罗宾向左行走" width="72"> | <img src="dist/robin-previews/running-right.gif" alt="罗宾向右行走" width="72"> | <img src="dist/robin-previews/waving.gif" alt="罗宾抬手" width="72"> | <img src="dist/robin-previews/jumping.gif" alt="罗宾正面抱臂" width="72"> | <img src="dist/robin-previews/failed.gif" alt="罗宾叉腿站姿" width="72"> | <img src="dist/robin-previews/review.gif" alt="罗宾喝饮料" width="72"> |
 
-## 安装
+## 📦 安装
 
 1. 从 GitHub **Releases → Assets** 下载 `stardew-codex-pets.zip` 并解压。也可以直接使用本地 `dist/` 中已构建的角色文件夹。
 2. 将想安装的角色文件夹复制到 `~/.codex/pets/`。如果设置了 `CODEX_HOME`，则复制到其下的 `pets/`。每个角色文件夹内应有 `pet.json` 和 `spritesheet.webp`。
 3. 在 Codex 的 **设置 → Pets** 中刷新列表并选择角色。
 
-## 构建
+## 🛠️ 构建
 
 准备 `assets/<角色 ID>/` 下的原图，文件路径和校验值见各角色的 `*-original-source.json`。在项目根目录用 Python 3.12 执行以下命令。依赖只需安装一次，构建默认处理全部角色。
 
@@ -63,7 +65,7 @@ python scripts/build_pets.py
 
 本项目的代码和文档采用 [MIT](LICENSE)。引入工具与原版游戏美术各自遵循原权利方的条款。公开分享图集、预览或安装包前，请核对素材分发权限。见[第三方来源与许可说明](THIRD_PARTY_NOTICES.md)。
 
-## 致谢
+## 🌷 致谢
 
 感谢 ConcernedApe（Eric Barone）创作[《星露谷物语》](https://www.stardewvalley.net)和这些令人难忘的角色。
 
