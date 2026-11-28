@@ -1,7 +1,7 @@
 # 星露谷角色宠物
 
 [![角色数量 5](https://img.shields.io/badge/pets-5-ff5d5d)](#动画预览)
-[![游戏 Stardew Valley](https://img.shields.io/badge/game-Stardew%20Valley-487a47)](https://github.com/Huu-Yuu/StardewValley-Assets)
+[![游戏 Stardew Valley](https://img.shields.io/badge/game-Stardew%20Valley-487a47)](https://www.stardewvalley.net)
 [![代码许可 MIT](https://img.shields.io/badge/license-MIT%20%28code%29-b58516)](THIRD_PARTY_NOTICES.md)
 
 **简体中文** ｜ [**English**](README.md)
